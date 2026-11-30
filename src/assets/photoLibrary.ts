@@ -10,9 +10,7 @@ import joshOverheadPress from "./photos/optimized/josh-overhead-press.jpg";
 import joshLogPress from "./photos/optimized/josh-log-press.jpg";
 import joshKegOverhead from "./photos/optimized/josh-keg-overhead.jpg";
 import clientBeamLift from "./photos/optimized/client-beam-lift.jpg";
-import clientFrameDeadlift from "./photos/optimized/client-frame-deadlift.jpg";
 import clientKegCarry from "./photos/optimized/client-keg-carry.jpg";
-import clientKegRun from "./photos/optimized/client-keg-run.jpg";
 import clientPlateLift from "./photos/optimized/client-plate-lift.jpg";
 import truckPull from "./photos/optimized/truck-pull.jpg";
 import teamTrophies from "./photos/optimized/team-trophies.jpg";
@@ -46,8 +44,6 @@ export const widePhotos: Photo[] = [
 export const galleryPhotos: Photo[] = [
   ...joshPhotos,
   { src: teamTrophies, alt: "New Scotland Strength athletes with their trophies at Nova Scotia's Strongest 2026" },
-  { src: clientFrameDeadlift, alt: "New Scotland Strength client deadlifting a loaded frame at a strongman competition" },
-  { src: clientKegRun, alt: "New Scotland Strength client running with a keg at a strongman competition" },
   { src: clientBeamLift, alt: "New Scotland Strength client lifting a loaded wooden beam as a judge signals" },
   { src: clientKegCarry, alt: "New Scotland Strength client carrying a keg at a strongman competition" },
   { src: clientPlateLift, alt: "New Scotland Strength client lifting a stack of plates by the handle" },
