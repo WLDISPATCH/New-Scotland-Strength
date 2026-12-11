@@ -6,7 +6,7 @@ import joshPortrait from "../assets/photos/optimized/showcase-deadlift.jpg";
 import joshKeg from "../assets/photos/optimized/josh-keg-overhead.jpg";
 import joshYoke from "../assets/photos/optimized/contact-yk.jpg";
 import clientPlateLift from "../assets/photos/optimized/client-plate-lift.jpg";
-import clientKegRun from "../assets/photos/optimized/client-keg-run.jpg";
+import joshOverheadPress from "../assets/photos/optimized/josh-overhead-press.jpg";
 import truckPull from "../assets/photos/optimized/truck-pull.jpg";
 import teamTrophies from "../assets/photos/optimized/team-trophies.jpg";
 import CredentialTicker from "../components/CredentialTicker";
@@ -25,7 +25,7 @@ const stripPhotos = [
   { src: clientPlateLift, alt: "New Scotland Strength client lifting a stack of plates by the handle" },
   { src: truckPull, alt: "Athlete in a New Scotland Strength hat pulling a truck" },
   { src: joshYoke, alt: "Josh Dunbar carrying a yoke during competition" },
-  { src: clientKegRun, alt: "New Scotland Strength client running with a keg at a strongman competition" },
+  { src: joshOverheadPress, alt: "Josh Dunbar pressing a barbell overhead in a strongman gym" },
   { src: teamTrophies, alt: "New Scotland Strength athletes with their trophies at Nova Scotia's Strongest 2026" },
 ];
 
