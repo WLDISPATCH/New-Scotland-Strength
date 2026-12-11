@@ -1,9 +1,9 @@
 // Presentation data for the "Meet Program" design: the four coaching options as competition
 // "events", and the kinds of people the coaching is for. Facts come from siteData and the FAQ.
 import clientBeamLift from "../assets/photos/optimized/client-beam-lift.jpg";
-import clientFrameDeadlift from "../assets/photos/optimized/client-frame-deadlift.jpg";
+import joshOverheadPress from "../assets/photos/optimized/josh-overhead-press.jpg";
 import clientKegCarry from "../assets/photos/optimized/client-keg-carry.jpg";
-import clientKegRun from "../assets/photos/optimized/client-keg-run.jpg";
+import joshLogPress from "../assets/photos/optimized/josh-log-press.jpg";
 import teamTrophies from "../assets/photos/optimized/team-trophies.jpg";
 import { services } from "./siteData";
 import type { ServiceItem } from "./siteData";
@@ -87,8 +87,8 @@ export const audiences = [
   {
     title: "Fat loss that lasts",
     text: "Smart programming plus practical nutrition, so the weight comes off without losing the strength you built.",
-    photo: clientFrameDeadlift,
-    alt: "New Scotland Strength client deadlifting a loaded frame at a strongman competition",
+    photo: joshOverheadPress,
+    alt: "Josh Dunbar pressing a barbell overhead in a strongman gym",
   },
   {
     title: "Strong for life",
@@ -99,8 +99,8 @@ export const audiences = [
   {
     title: "Meet day",
     text: "A first strongman show or a powerlifting meet. Prep is built around peaking on the right day — by a coach who still competes.",
-    photo: clientKegRun,
-    alt: "New Scotland Strength client running with a keg at a strongman competition",
+    photo: joshLogPress,
+    alt: "Josh Dunbar pressing a log overhead at an outdoor strongman competition",
   },
 ];
 
