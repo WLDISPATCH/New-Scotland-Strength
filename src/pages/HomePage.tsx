@@ -2,6 +2,7 @@ import { ArrowRight, Plus } from "lucide-react";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import heroPhoto from "../assets/photos/optimized/josh-log-press.jpg";
+import heroSrcSet from "../assets/photos/optimized/josh-log-press.jpg?w=640;1400&format=webp&quality=72&withoutEnlargement&as=srcset";
 import joshPortrait from "../assets/photos/optimized/showcase-deadlift.jpg";
 import joshKeg from "../assets/photos/optimized/josh-keg-overhead.jpg";
 import joshYoke from "../assets/photos/optimized/contact-yk.jpg";
@@ -94,8 +95,13 @@ export default function HomePage() {
           <figure className="lg:col-span-6">
             <img
               src={heroPhoto}
+              srcSet={heroSrcSet}
+              sizes="(min-width: 1024px) 50vw, 100vw"
               alt="Josh Dunbar pressing a log overhead at an outdoor strongman competition"
               className="aspect-[4/5] w-full object-cover object-top sm:aspect-[5/4] lg:aspect-[6/5]"
+              // First large image on the page: fetch it ahead of the rest. React 18 has no
+              // typed fetchPriority prop, so pass the lowercase HTML attribute through.
+              {...{ fetchpriority: "high" }}
             />
             <figcaption className="mono mt-3 text-steel">Josh Dunbar · log press · outdoor strongman</figcaption>
           </figure>
@@ -103,6 +109,7 @@ export default function HomePage() {
           <div className="flex flex-col gap-10 lg:col-span-6 lg:pl-8 xl:pl-16">
             <div>
               <h1 className="heading text-[1.75rem] sm:text-[2.25rem]">
+                <span className="mono mb-3 block text-brand">Personal trainer in Halifax, NS</span>
                 Coaching for people who want to get stronger and train with more direction.
               </h1>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-steel">
