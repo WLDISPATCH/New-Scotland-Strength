@@ -16,6 +16,8 @@ export default function PageMeta({ path }: { path: PagePath }) {
       document.querySelector(selector)?.setAttribute(attr, value);
 
     set('meta[name="description"]', "content", description);
+    // The 404 page sets noindex; put it back when navigating on to a real page.
+    set('meta[name="robots"]', "content", "index, follow");
     set('link[rel="canonical"]', "href", url);
     set('meta[property="og:title"]', "content", title);
     set('meta[property="og:description"]', "content", description);
